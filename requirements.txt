@@ -1,0 +1,7 @@
+tensorflow
+pyarrow
+pandas
+numpy
+scikit-learn
+matplotlib
+requests
